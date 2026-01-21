@@ -1,0 +1,10 @@
+Name: {name}
+Email: {email}
+Phone: {phone}
+
+Message:
+{message}
+
+---
+Sent from: {source_label}
+URL: {source_url}

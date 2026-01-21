@@ -1,0 +1,10 @@
+Vardas: {name}
+El. paštas: {email}
+Telefonas: {phone}
+
+Žinutė:
+{message}
+
+---
+Siųsta iš: {source_label}
+URL: {source_url}
